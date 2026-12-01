@@ -10,4 +10,4 @@ Completed Tasks
 - [x] Download HackerRank certificate
 - [x] Upload HackerRank certificate PDF to GitHub
 - [x] Add certificate to LinkedIn profile
-- HackerRank Profile https://www.hackerrank.com/profile/ranajayesh675-eng 
+- [x] HackerRank Profile https://www.hackerrank.com/profile/ranajayesh675-eng 
