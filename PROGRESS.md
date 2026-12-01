@@ -10,3 +10,4 @@ Completed Tasks
 - Downloaded HackerRank certificate.
 - Uploaded HackerRank certificate PDF to GitHub.
 - Added certificate to LinkedIn profile.
+- HackerRank Profile https://www.hackerrank.com/profile/ranajayesh675-eng 
